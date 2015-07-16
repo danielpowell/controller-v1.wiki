@@ -24,6 +24,8 @@ the README included in there.)
 
 Hans-Christoph Steiner <hans@eds.org>
 
+
+
 # Beatmangle
 
-Click load and select a sound file; there are two buttons which change pitch, not sure if they are working.
+Click load sound loop and select a sound file; there are two buttons which change pitch randomly, not sure if they are working.
