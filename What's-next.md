@@ -6,6 +6,4 @@ Could also buy a small touch screen and usb keyboard and mouse as back up, relat
 
 # To do
 
-Fix pitch buttons on beatmangler.
-
 Add 5th button to controller and add input to _live input_ on mixer.
