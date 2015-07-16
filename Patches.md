@@ -1,5 +1,9 @@
 # Pduino
 
+Set serial port using radio buttons at top right.
+
+Knobs 1 - 4 send to mixer.
+
 This package includes a Pd object and a matching Arduino firmware.  It allows
 you to control the Arduino board from Pd without having to program in
 Arduino's C++.
