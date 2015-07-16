@@ -1,6 +1,6 @@
 # Pduino
 
-Set serial port using radio buttons at top right.
+Set serial port using radio buttons at top left.
 
 Knobs 1 - 4 send to mixer.
 
