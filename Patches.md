@@ -36,4 +36,21 @@ Hans-Christoph Steiner <hans@eds.org>
 
 # Beatmangle
 
-Click load sound loop and select a sound file; there are two buttons which change pitch randomly, not sure if they are working.
+Click load sound loop and select a sound file; there are two buttons which change pitch randomly, not sure if they are working. Graph on Parent to Control Panel.
+
+# Sample patches: Bowl / Drine / Musicboxmbira / Skindrum 1 & 2
+
+Sample loops of .wavs and pitches x1 x0.1 x10 and random pitch/time options. Graph on Parent to Control Panel.
+
+# Mixer
+
+Takes all sends, Graph on Parent to Control Panel.
+
+# Live inputs
+
+Monitors input from sound card, sample and pitch x1 x0.1 x10 and random pitch/time options. Graph on Parent to Control Panel.
+
+# Control Panel
+
+Main instrument for live performance.
+
