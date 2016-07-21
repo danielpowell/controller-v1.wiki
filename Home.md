@@ -1,5 +1,5 @@
-I started building this collection of Pure Data patches to be used in the duo Gus Garside and I have been in for the last 8 years, The Static Memories.
+I started building this collection of Pure Data (Pd) patches to be used in my practice as a sound artist and member of various electro acoustic improv groups.
 
-It consists of a series of PD patches for working with audio files; the Pduino Firmware, which is used to feed control signals from a hand built USB controller to PD; and a live input patch which is based on one of the audio file patches.
+In 2016 I decided to move the patches to a Raspberry Pi with a touchscreen. The Control Panel Pd patch has been adapted to work with the touchscreen and take input from up to 8 rotary single gang potentiometers via an MCP3008.
 
 
