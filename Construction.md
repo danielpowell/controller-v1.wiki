@@ -5,4 +5,4 @@ I used the official Raspberry Pi touchscreen which you can find [here](https://w
 The Raspberry Pi won't take analogue input from the potentiometers so I've routed them through an [MCP3008](https://cdn-shop.adafruit.com/datasheets/MCP3008.pdf)
 
 Here's a wiring diagram:
-![]([Imgur](http://i.imgur.com/He35vD3.png))
+![](http://i.imgur.com/He35vD3.png)
