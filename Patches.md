@@ -13,4 +13,4 @@ Similar to above, but will record a live input into the sound card.
 A granulator patch for live inputs.
 
 
-There is also 'Control Panel Ceramics' which only uses live samplers which I used for a performance with Paul Khimasia Morgan at the Ceramic House, Brighton in May 2016.
+There is also ### _'Control Panel Ceramics'_ which only uses live samplers which I used for a performance with Paul Khimasia Morgan at the Ceramic House, Brighton in May 2016.
