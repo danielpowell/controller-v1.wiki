@@ -1,3 +1,5 @@
+The main Pd patch for performance is the Control Panel. 
+
 The current Control Panel (as of 7/2016) consists of:
 
 ### _5 x file samplers_.
@@ -9,3 +11,6 @@ Similar to above, but will record a live input into the sound card.
 
 ### _Granulator_
 A granulator patch for live inputs.
+
+
+There is also 'Control Panel Ceramics' which only uses live samplers which I used for a performance with Paul Khimasia Morgan at the Ceramic House, Brighton in May 2016.
