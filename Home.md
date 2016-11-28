@@ -4,4 +4,5 @@ In 2016 I decided to move the patches to a Raspberry Pi with a touchscreen. The 
 
 ![](https://danpowelldanpowell.files.wordpress.com/2016/07/dsc0135.jpg?w=830)
 
+![](https://danpowelldanpowell.files.wordpress.com/2016/07/dsc0208.jpg?w=830)
 
